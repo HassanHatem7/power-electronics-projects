@@ -4,6 +4,10 @@
 > **Course:** `E2E350` — Power Electronics · **Tools:** LTspice, Proteus 8 Professional, EasyEDA, PCB Fabrication
 
 A curated portfolio of **7 Power Electronics hardware projects** designed, simulated, prototyped on breadboards, fabricated on custom PCBs, and experimentally verified in the laboratory.
+[https://img.shields.io/badge/Simulation-LTspice%20%7C%20Proteus-blue]
+[https://img.shields.io/badge/PCB%20Design-EasyEDA-orange]
+[https://img.shields.io/badge/Course-E2E350%20Power%20Electronics-yellowgreen]
+[https://img.shields.io/badge/Projects-7%20Hardware%20Prototypes-brightgreen]
 
 ---
 
