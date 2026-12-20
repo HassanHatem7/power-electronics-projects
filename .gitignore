@@ -1,0 +1,12 @@
+# macOS system files
+.DS_Store
+._*
+
+# Heavy RAW / Apple HEIC originals (web-ready JPG/JPEG/PNG versions are included in media/)
+*.dng
+*.DNG
+*.heic
+*.HEIC
+
+# Duplicate copies
+*_copy.*
