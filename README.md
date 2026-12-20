@@ -1,8 +1,8 @@
 # ⚡ Power Electronics Projects
-[https://img.shields.io/badge/Simulation-LTspice%20%7C%20Proteus-blue]
-[https://img.shields.io/badge/PCB%20Design-EasyEDA-orange]
-[https://img.shields.io/badge/Course-E2E350%20Power%20Electronics-yellowgreen]
-[https://img.shields.io/badge/Projects-7%20Hardware%20Prototypes-brightgreen]
+![https://img.shields.io/badge/Simulation-LTspice%20%7C%20Proteus-blue]
+![https://img.shields.io/badge/PCB%20Design-EasyEDA-orange]
+![https://img.shields.io/badge/Course-E2E350%20Power%20Electronics-yellowgreen]
+![https://img.shields.io/badge/Projects-7%20Hardware%20Prototypes-brightgreen]
 
 > **Karabük University** · Faculty of Engineering and Natural Sciences · Department of Electrical & Electronics Engineering  
 > **Course:** `E2E350` — Power Electronics · **Tools:** LTspice, Proteus 8 Professional, EasyEDA, PCB Fabrication
