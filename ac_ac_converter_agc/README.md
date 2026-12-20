@@ -1,8 +1,11 @@
 [← Back to All Projects](../README.md)
 
-# AC–AC Converter with Automatic Gain Control (AGC)
+# ⚡ AC–AC Converter with Automatic Gain Control (AGC)
 
-> **Topology:** Closed-Loop Analog AGC · **Input:** $1\text{–}48\,\text{V}_{\text{AC}}$ · **Target Output:** $3\text{–}3.3\,\text{V}_{\text{AC}}$ · **Tools:** Proteus, EasyEDA Pro
+<img src="https://img.shields.io/badge/Software-Proteus%20%7C%20EasyEDA%20Pro-blue" alt="Software"> <img src="https://img.shields.io/badge/Input%20Range-1V%20to%2048V%20AC-orange" alt="Input Range"> <img src="https://img.shields.io/badge/Target%20Output-3V%20to%203.3V%20AC-green" alt="Target Output"> <img src="https://img.shields.io/badge/Topology-Analog%20AGC-brightgreen" alt="Topology">
+
+## 📌 Project Overview
+
 
 ## Overview
 
