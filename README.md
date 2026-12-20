@@ -1,9 +1,6 @@
 # ⚡ Power Electronics Hardware Projects — Karabük University (E2E350)
 
-<img src="https://img.shields.io/badge/Software-LTspice%20%7C%20Proteus%20%7C%20EasyEDA-blue" alt="Software">
-<img src="https://img.shields.io/badge/Course-E2E350%20Power%20Electronics-orange" alt="Course">
-<img src="https://img.shields.io/badge/University-Karabuk%20University-green" alt="University">
-<img src="https://img.shields.io/badge/Projects-7%20Hardware%20Prototypes-brightgreen" alt="Projects">
+<img src="https://img.shields.io/badge/Software-LTspice%20%7C%20Proteus%20%7C%20EasyEDA-blue" alt="Software"><img src="https://img.shields.io/badge/Course-E2E350%20Power%20Electronics-orange" alt="Course"><img src="https://img.shields.io/badge/University-Karabuk%20University-green" alt="University"><img src="https://img.shields.io/badge/Projects-7%20Hardware%20Prototypes-brightgreen" alt="Projects">
 
 
 ## 📌 Project Overview
