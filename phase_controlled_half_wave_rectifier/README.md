@@ -1,10 +1,12 @@
 [← Back to All Projects](../README.md)
 
-# Phase-Controlled Half-Wave Rectifier (SCR)
+# 🎛️ Phase-Controlled Half-Wave Rectifier (SCR)
+
+<img src="https://img.shields.io/badge/Software-LTspice%20%7C%20Proteus%20%7C%20EasyEDA-blue" alt="Software"> <img src="https://img.shields.io/badge/SCR-MCR100--6%20(400V)-orange" alt="SCR"> <img src="https://img.shields.io/badge/Firing%20Angle-0%20to%20180%20deg-green" alt="Firing Angle"> <img src="https://img.shields.io/badge/Load-10%20Ohm%20Resistive-brightgreen" alt="Load">
 
 > **Topology:** SCR Phase-Controlled Half-Wave Rectification · **Core Device:** `MCR100-6` SCR ($V_{\text{DRM}} = 400\,\text{V}$) · **Tools:** LTspice, Proteus, EasyEDA
 
-## Overview
+## 📌 Project Overview
 
 This project presents the analytical modeling, multi-platform simulation (**LTspice** and **Proteus**), breadboard troubleshooting, and custom PCB implementation of an **Advanced Phase-Controlled Half-Wave Rectification System**. Using an **`MCR100-6` Silicon Controlled Rectifier (SCR)** and an adjustable RC phase-shift triggering network, the circuit delivers variable regulated DC power across a **$10\,\Omega$** resistive load over nearly the entire $0^\circ\text{–}180^\circ$ positive half-cycle of a $50\,\text{Hz}$ sinusoidal input.
 
