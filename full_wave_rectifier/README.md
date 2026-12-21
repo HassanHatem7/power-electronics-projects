@@ -1,10 +1,12 @@
 [← Back to All Projects](../README.md)
 
-# Full-Wave Bridge Rectifier (FWR)
+# 〰️ Full-Wave Bridge Rectifier (FWR)
+
+<img src="https://img.shields.io/badge/Software-LTspice%20%7C%20EasyEDA-blue" alt="Software"> <img src="https://img.shields.io/badge/Topology-4--Diode%20Bridge-orange" alt="Topology"> <img src="https://img.shields.io/badge/Diodes-1N4007%20(x4)-green" alt="Diodes"> <img src="https://img.shields.io/badge/Output%20Freq-100%20Hz%20(2x%20Input)-brightgreen" alt="Output Frequency">
 
 > **Topology:** 4-Diode Full-Wave Bridge · **Diodes:** `1N4007` ($\times 4$) · **Output Frequency:** $f_{\text{out}} = 2 f_{\text{in}}$ · **Tools:** LTspice, EasyEDA
 
-## Overview
+## 📌 Project Overview
 
 This project covers the theoretical analysis, LTspice transient simulation, PCB layout, fabrication, and oscilloscope testing of a **Full-Wave Bridge Rectifier (FWR)** using four `1N4007` diodes. By conducting through alternate diode pairs on both halves of the sinusoidal AC input, the circuit converts alternating current into pulsating DC at double the input frequency with higher efficiency than half-wave rectification.
 
