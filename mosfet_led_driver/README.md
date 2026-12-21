@@ -1,10 +1,12 @@
 [← Back to All Projects](../README.md)
 
-# MOSFET LED Driver (NE555 Astable Switch)
+# 🟢 MOSFET LED Driver — NE555 Astable Switch
+
+<img src="https://img.shields.io/badge/Software-Proteus%20%7C%20EasyEDA-blue" alt="Software"> <img src="https://img.shields.io/badge/Timer%20IC-NE555%20Astable-orange" alt="Timer IC"> <img src="https://img.shields.io/badge/MOSFET-IRFZ44N-green" alt="MOSFET"> <img src="https://img.shields.io/badge/Supply-12V%20DC-brightgreen" alt="Supply">
 
 > **Topology:** `NE555` Astable Oscillator + `IRFZ44N` Low-Side MOSFET Driver · **Supply:** $12\,\text{V}_{\text{DC}}$ · **Tools:** Proteus, EasyEDA
 
-## Overview
+## 📌 Project Overview
 
 This project implements a **MOSFET-driven blinking LED circuit** controlled by an **NE555 timer IC** configured in astable mode. The timer generates a variable-frequency square wave (tuned via a potentiometer) that drives the gate of an **`IRFZ44N` N-channel power MOSFET** to switch the LED load cleanly at ~1 Hz. The design was verified in Proteus, tested on a breadboard with an oscilloscope, and migrated to a custom EasyEDA PCB.
 
