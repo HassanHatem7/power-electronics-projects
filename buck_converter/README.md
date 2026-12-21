@@ -1,10 +1,12 @@
 [← Back to All Projects](../README.md)
 
-# Buck (Step-Down) DC–DC Converter
+# 🔌 Buck (Step-Down) DC–DC Converter (12V → 5V)
+
+<img src="https://img.shields.io/badge/Software-LTspice%20%7C%20EasyEDA-blue" alt="Software"> <img src="https://img.shields.io/badge/Conversion-12V%20to%205V%20DC-orange" alt="Conversion"> <img src="https://img.shields.io/badge/Frequency-100%20kHz-green" alt="Frequency"> <img src="https://img.shields.io/badge/Duty%20Cycle-41.7%25-brightgreen" alt="Duty Cycle">
 
 > **Topology:** Non-Isolated DC–DC Buck · **Conversion:** $12\,\text{V} \rightarrow 5\,\text{V}$ ($10\,\Omega$ load) · **Frequency:** $100\,\text{kHz}$ · **Tools:** LTspice, EasyEDA
 
-## Overview
+## 📌 Project Overview
 
 This project designs, simulates, and fabricates a non-isolated **DC–DC Buck (Step-Down) Converter** that efficiently converts a **$12\,\text{V}_{\text{DC}}$** supply down to a regulated **$5\,\text{V}_{\text{DC}}$** output across a **$10\,\Omega$** resistive load. Operating in Continuous Conduction Mode (CCM) at **$100\,\text{kHz}$**, the converter replaces inefficient resistive voltage division with high-frequency MOSFET switching and LC filtering.
 
