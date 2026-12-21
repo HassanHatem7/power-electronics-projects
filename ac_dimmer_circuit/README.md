@@ -1,10 +1,10 @@
 [← Back to All Projects](../README.md)
 
-# AC Dimmer Circuit (TRIAC / DIAC Phase Control)
+# 💡 AC Dimmer Circuit — TRIAC / DIAC Phase Control
 
-> **Topology:** TRIAC Phase Control · **Core Devices:** `BTB24-600B` TRIAC + `DB3` DIAC · **Tools:** Proteus 8 Professional, EasyEDA
+<img src="https://img.shields.io/badge/Software-Proteus%208%20%7C%20EasyEDA-blue" alt="Software"> <img src="https://img.shields.io/badge/Switch-BTB24--600B%20TRIAC-orange" alt="Switch"> <img src="https://img.shields.io/badge/Trigger-DB3%20DIAC-green" alt="Trigger"> <img src="https://img.shields.io/badge/Control-Phase%20Angle%20Control-brightgreen" alt="Control">
 
-## Overview
+## 📌 Project Overview
 
 This project covers the design, simulation, breadboard verification, and custom PCB fabrication of a **phase-controlled AC dimmer circuit** built around a **TRIAC (`BTB24-600B`)** and a **DIAC (`DB3`)**. By adjusting an RC phase-shift network with a potentiometer, the circuit controls the TRIAC firing angle symmetrically across both positive and negative half-cycles of the AC supply, smoothly regulating the power delivered to an AC lamp load.
 
