@@ -1,10 +1,12 @@
 [← Back to All Projects](../README.md)
 
-# Boost (Step-Up) DC–DC Converter
+# 🔋 Boost (Step-Up) DC–DC Converter (5V → 12V)
+
+<img src="https://img.shields.io/badge/Software-LTspice%20%7C%20EasyEDA-blue" alt="Software"> <img src="https://img.shields.io/badge/Conversion-5V%20to%2012V%20DC-orange" alt="Conversion"> <img src="https://img.shields.io/badge/Frequency-25%20kHz-green" alt="Frequency"> <img src="https://img.shields.io/badge/Duty%20Cycle-58.33%25-brightgreen" alt="Duty Cycle">
 
 > **Topology:** Non-Isolated DC–DC Boost · **Conversion:** $5\,\text{V} \rightarrow 12\,\text{V}$ ($0.5\,\text{A}$) · **Frequency:** $25\,\text{kHz}$ · **Tools:** LTspice, EasyEDA
 
-## Overview
+## 📌 Project Overview
 
 This project implements a non-isolated **DC–DC Boost (Step-Up) Converter** designed to step up a **$5\,\text{V}_{\text{DC}}$** input to **$12\,\text{V}_{\text{DC}}$** at **$0.5\,\text{A}$** load current ($R_L = 24\,\Omega$). The workflow covers analytical sizing for Continuous Conduction Mode (CCM), LTspice transient simulation, breadboard testing with MCU-generated PWM, and custom PCB fabrication and verification.
 
